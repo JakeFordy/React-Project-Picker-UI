@@ -1,0 +1,9 @@
+.v21 { position: relative; }
+.v21-field { display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 12px; background: var(--pk-bg); border: 1px solid var(--pk-line); border-radius: 11px; }
+.v21-field:focus-within { border-color: var(--pk-accent); box-shadow: 0 0 0 3px var(--pk-accent-soft); }
+.v21-ic { display: flex; width: 24px; justify-content: center; color: var(--pk-ink-3); }
+.v21-field input { flex: 1; min-width: 0; border: 0; outline: none; background: none; font: inherit; font-size: 16px; color: var(--pk-ink); }
+.v21-field.has input { font-weight: 600; cursor: pointer; }
+.v21-badge { font: 12px ui-monospace, Menlo, monospace; color: var(--pk-ink-3); }
+.v21-create { border-top: 1px dashed var(--pk-line); border-radius: 0 0 8px 8px; margin-top: 4px; }
+.v21-plus { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 8px; background: var(--pk-accent-soft); color: var(--pk-accent); }

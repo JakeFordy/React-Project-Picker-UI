@@ -1,0 +1,24 @@
+.v18 { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--pk-bg); border: 1px solid var(--pk-line); border-radius: 10px; overflow: hidden; }
+.v18:focus-within { border-color: var(--pk-accent); }
+.v18-in { display: flex; align-items: center; gap: 8px; padding: 0 12px; background: var(--pk-bg-2); border-bottom: 1px solid var(--pk-line); }
+.v18-prompt { color: var(--pk-accent); font-weight: 700; font-size: 18px; }
+.v18-in input { flex: 1; height: 40px; border: 0; outline: none; background: none; font: inherit; font-size: 16px; color: var(--pk-ink); }
+.v18-n { font-size: 12px; color: var(--pk-ink-3); }
+.v18-list { max-height: 250px; padding: 4px; }
+.v18-opt { display: flex; align-items: center; gap: 10px; height: 32px; padding: 0 8px; border-radius: 6px; cursor: pointer; font-size: 13px; }
+.v18-opt[data-active] { background: var(--pk-accent-soft); }
+.v18-k { display: flex; }
+.v18-name { font-weight: 600; white-space: nowrap; }
+.v18-path { flex: 1; min-width: 0; color: var(--pk-ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 12px; }
+.v18-meter { width: 44px; height: 4px; border-radius: 4px; background: var(--pk-bg-3); overflow: hidden; flex: none; }
+.v18-meter span { display: block; height: 100%; background: var(--pk-accent); border-radius: 4px; transition: width .2s var(--pk-ease); }
+.v18-crumb {
+  display: flex; align-items: center; gap: 2px; width: 100%; height: 42px; padding: 0 12px; cursor: pointer; text-align: left;
+  font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--pk-ink-2);
+  background: var(--pk-bg-2); border: 1px solid var(--pk-line); border-radius: 10px; overflow: hidden; white-space: nowrap;
+}
+.v18-crumb:hover, .v18-crumb:focus-visible { border-color: var(--pk-accent); outline: none; }
+.v18-crumb .v18-k { margin-right: 8px; }
+.v18-crumb i { font-style: normal; color: var(--pk-ink-3); margin: 0 4px; }
+.v18-crumb .last { color: var(--pk-ink); font-weight: 700; }
+.v18-br { margin-left: auto; padding-left: 10px; color: var(--pk-accent); font-size: 12.5px; }

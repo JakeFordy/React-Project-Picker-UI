@@ -1,0 +1,15 @@
+.v05 { background: var(--pk-bg); border: 1px solid var(--pk-line); border-radius: var(--pk-radius); overflow: hidden; box-shadow: var(--pk-shadow); }
+.v05-search { display: flex; align-items: center; gap: 10px; padding: 0 14px; border-bottom: 1px solid var(--pk-line); color: var(--pk-ink-3); }
+.v05-search input { flex: 1; height: 48px; border: 0; outline: none; background: none; font: inherit; font-size: 16px; color: var(--pk-ink); }
+.v05-body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); height: 280px; }
+.v05-list { max-height: none; border-right: 1px solid var(--pk-line); }
+.v05-list .pk-opt { min-height: 38px; }
+.v05-kind { display: flex; }
+.v05-cur { margin-left: auto; font-size: 11.5px; color: var(--pk-accent); font-weight: 600; }
+.v05-pane { position: relative; padding: 18px; background: var(--pk-bg-2); overflow: hidden; }
+.v05-detail h4 { margin: 12px 0 4px; font-size: 18px; }
+.v05-detail p { margin: 0 0 14px; color: var(--pk-ink-2); font-size: 14px; }
+.v05-detail dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 0; font-size: 13px; }
+.v05-detail dt { color: var(--pk-ink-3); }
+.v05-detail dd { margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; overflow-wrap: anywhere; }
+@media (max-width: 560px) { .v05-body { grid-template-columns: 1fr; height: auto; } .v05-list { max-height: 240px; border-right: 0; } .v05-pane { display: none; } }

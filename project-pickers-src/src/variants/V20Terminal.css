@@ -1,0 +1,21 @@
+.v20 {
+  padding: 14px 16px; min-height: 180px; cursor: text; border-radius: 12px;
+  font: 13.5px/1.6 ui-monospace, SFMono-Regular, Menlo, monospace; color: #d6dae3; background: #0f1218;
+  box-shadow: inset 0 0 0 1px #232834;
+}
+.v20-out { color: #7d8597; }
+.v20-cmd { color: #d6dae3; }
+.v20-line { display: flex; flex-wrap: wrap; align-items: center; gap: 0; }
+.v20-user { color: #7ee2a8; }
+.v20-cwd { color: #7fb0ff; }
+.v20-git { color: #f0b86e; }
+.v20-dollar { margin: 0 8px 0 4px; color: #d6dae3; }
+.v20-cd { color: #c79bff; margin-right: 8px; }
+.v20-line input { flex: 1; min-width: 120px; border: 0; outline: none; background: none; font: inherit; font-size: 16px; color: #fff; caret-color: #7ee2a8; }
+.v20-line input::placeholder { color: #4a5263; }
+.v20-comp { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 4px; }
+.v20-c { padding: 0 4px; border-radius: 4px; color: #aab1c0; cursor: pointer; }
+.v20-c[data-active] { background: #2a3550; color: #fff; }
+.v20-c mark { color: #7ee2a8; }
+.v20-err { color: #ff8a8a; }
+.v20-ghost { margin-top: 4px; color: #4f586b; font-size: 12px; }

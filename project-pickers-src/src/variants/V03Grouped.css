@@ -1,0 +1,14 @@
+.v03 { position: relative; max-width: 320px; }
+.v03-btn {
+  display: flex; align-items: center; gap: 9px; width: 100%; height: 42px; padding: 0 10px 0 12px;
+  font: inherit; font-size: 15px; color: var(--pk-ink); cursor: pointer; text-align: left;
+  background: var(--pk-bg); border: 1px solid var(--pk-line); border-radius: 10px; box-shadow: 0 1px 2px rgb(0 0 0 / .05);
+}
+.v03-btn:focus-visible, .v03-btn[aria-expanded=true] { outline: none; border-color: var(--pk-accent); box-shadow: 0 0 0 3px var(--pk-accent-soft); }
+.v03-val { flex: 1; font-weight: 580; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.v03-ph { flex: 1; color: var(--pk-ink-3); }
+.v03-chev { display: flex; color: var(--pk-ink-3); transition: rotate .2s var(--pk-ease); }
+.v03-chev.up { rotate: 180deg; }
+.v03-pop { width: 360px; max-width: calc(100vw - 32px); right: auto; }
+.v03-search { display: flex; align-items: center; gap: 8px; padding: 0 12px; border-bottom: 1px solid var(--pk-line); color: var(--pk-ink-3); }
+.v03-search input { flex: 1; height: 42px; border: 0; outline: none; background: none; font: inherit; font-size: 16px; color: var(--pk-ink); }

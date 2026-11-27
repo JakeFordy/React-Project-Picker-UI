@@ -1,0 +1,19 @@
+.v06 { display: grid; gap: 10px; }
+.v06-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+@media (max-width: 520px) { .v06-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.v06-card {
+  display: grid; gap: 6px; justify-items: start; padding: 12px; cursor: pointer;
+  background: var(--pk-bg); border: 1px solid var(--pk-line); border-radius: 12px;
+  transition: border-color .15s, box-shadow .15s, background .15s;
+}
+.v06-card[data-active] { border-color: var(--pk-accent); box-shadow: 0 0 0 3px var(--pk-accent-soft); }
+.v06-name { font-weight: 600; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+.v06-picked {
+  display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px; text-align: left; cursor: pointer;
+  font: inherit; color: var(--pk-ink); background: var(--pk-bg); border: 1px solid var(--pk-line); border-radius: 14px;
+}
+.v06-picked:hover { border-color: var(--pk-accent); }
+.v06-picked:focus-visible { outline: 2px solid var(--pk-accent); outline-offset: 2px; }
+.v06-picked-text { flex: 1; min-width: 0; display: grid; }
+.v06-picked-text b { font-size: 16px; }
+.v06-change { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--pk-ink-2); }

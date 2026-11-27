@@ -1,0 +1,19 @@
+.v17 { margin: 0; font-size: clamp(19px, 2.6vw, 24px); line-height: 1.6; font-weight: 450; letter-spacing: -.01em; color: var(--pk-ink-2); }
+.v17 code { font-size: .78em; padding: 2px 6px; border-radius: 6px; background: var(--pk-bg-3); color: var(--pk-ink); }
+.v17-slot { position: relative; display: inline-block; }
+.v17-name {
+  display: inline-flex; align-items: center; gap: 4px; padding: 0 6px; margin: 0 -2px;
+  font: inherit; font-weight: 650; color: var(--pk-ink); cursor: pointer; background: none; border: 0; border-radius: 8px;
+  text-decoration: underline; text-decoration-color: var(--c, var(--pk-accent)); text-decoration-thickness: 3px; text-underline-offset: 5px;
+  transition: background .15s;
+}
+.v17-name:hover, .v17-name:focus-visible { background: var(--pk-bg-3); outline: none; }
+.v17-name.empty { color: var(--pk-accent); text-decoration-style: dashed; }
+.v17-name svg { color: var(--pk-ink-3); }
+.v17-input {
+  font: inherit; font-weight: 650; color: var(--pk-ink); padding: 0 6px; margin: 0 -2px; min-width: 6ch; max-width: 70vw;
+  background: var(--pk-accent-soft); border: 0; border-radius: 8px; outline: 2px solid var(--pk-accent); transition: width .12s;
+}
+.v17-pop { width: 260px; right: auto; font-size: 14px; letter-spacing: 0; line-height: 1.4; }
+.v17-opt { min-height: 36px; }
+.v17-dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }

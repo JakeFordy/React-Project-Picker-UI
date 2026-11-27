@@ -1,0 +1,14 @@
+.v16 { background: var(--pk-bg); border: 1px solid var(--pk-line); border-radius: var(--pk-radius); overflow: hidden; }
+.v16:focus-within { border-color: var(--pk-accent); box-shadow: 0 0 0 3px var(--pk-accent-soft); }
+.v16-search { display: flex; align-items: center; gap: 10px; padding: 0 14px; color: var(--pk-ink-3); }
+.v16-search input { flex: 1; height: 48px; border: 0; outline: none; background: none; font: inherit; font-size: 16px; color: var(--pk-ink); }
+.v16-tabs { display: flex; gap: 2px; padding: 0 8px 8px; overflow-x: auto; border-bottom: 1px solid var(--pk-line); }
+.v16-tab {
+  position: relative; display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 10px; flex: none;
+  font: inherit; font-size: 13px; font-weight: 550; color: var(--pk-ink-2); background: none; border: 0; border-radius: 8px; cursor: pointer;
+}
+.v16-tab[aria-selected=true] { color: var(--pk-ink); }
+.v16-ink { position: absolute; inset: 0; background: var(--pk-bg-3); border-radius: 8px; }
+.v16-label, .v16-count { position: relative; }
+.v16-count { font-size: 11px; color: var(--pk-ink-3); font-variant-numeric: tabular-nums; }
+.v16-list { height: 250px; max-height: none; }
